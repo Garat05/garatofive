@@ -208,7 +208,7 @@ function SubdomainRow({ subdomain, label, note }) {
       href={`https://${subdomain}`}
       style={{
         display: 'grid',
-        gridTemplateColumns: '14ch 1fr auto',
+        gridTemplateColumns: '20ch 1fr auto',
         gap: 24,
         alignItems: 'baseline',
         padding: '22px 0',
@@ -347,7 +347,7 @@ function App() {
         <div className="index-list">
           <SubdomainRow
             subdomain="oai.garatofive.com"
-            label="active engagements & advisory portfolio"
+            label="prototypes, concepts, frameworks"
             note="live" />
 
         </div>
